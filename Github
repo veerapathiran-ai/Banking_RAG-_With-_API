@@ -1,0 +1,26 @@
+git init	Initialize repository
+git clone URL	Clone repository
+git status	Check changes
+git add .	Stage all files
+git commit -m "message"	Commit changes
+git push	Upload changes
+git pull	Download updates
+git fetch	Fetch remote updates
+git branch	List branches
+git branch development	Create branch
+git checkout development	Switch branch
+git checkout -b feature	Create and switch branch
+git branch -d feature	Delete branch
+git push -u origin development	Push new branch
+git merge development	Merge branch
+git log --oneline	View commit history
+git remote -v	View GitHub connection
+git restore filename	Discard file changes
+git reset filename	Unstage file
+git stash	Temporarily save changes
+git stash pop	Restore stashed changes
+git rebase main	Rebase current branch onto main
+git diff	View code differences
+git tag v1.0	Create version tag
+git push origin main	Push main branch
+git pull origin main	Pull main branch

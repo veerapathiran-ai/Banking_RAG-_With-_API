@@ -1,0 +1,13 @@
+git init	Initialize Git repository
+git status	Check file changes
+git add .	Add all files
+git commit -m "message"	Save changes
+git branch	List branches
+git checkout -b development	Create and switch branch
+git checkout main	Switch to main
+git push	Upload changes to GitHub
+git pull	Download latest changes
+git fetch	Fetch remote updates
+git merge development	Merge development branch
+git log --oneline	View commit history
+git clone URL	Download a GitHub repository
